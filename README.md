@@ -30,7 +30,7 @@ A computer or laptop
 
 ### (With JUnit)
 1. Run `javac -cp junit-platform-console-standalone-1.14.3.jar *.java` to compile.
-2. Run `java Main` to play.
+2. Run `java Main.java` to play.
 3. Run `java -jar junit-platform-console-standalone-1.14.3.jar execute -cp . --scan-class-path` to run tests.
 
 # Assets
