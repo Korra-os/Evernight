@@ -24,9 +24,16 @@ A computer or laptop
  Java JDK, only tested for 25.0.5.1
 
 ## Compiling, Running, & Testing
+### (Without JUnit)
+1. Run `javac (Get-ChildItem *.java | Where-Object { $_.Name -ne "GameTest.java" } | Select-Object -ExpandProperty Name)` to compile.
+2. Run `java Main` to play.
+
+### (With JUnit)
 1. Run `javac -cp junit-platform-console-standalone-1.14.3.jar *.java` to compile.
 2. Run `java Main.java` to play.
 3. Run `java -jar junit-platform-console-standalone-1.14.3.jar execute -cp . --scan-class-path` to run tests.
+
+4. 
 
 # Assets
 Every sprite within Evernight has been created by me through the use of Piskel, Paint 3D, and Pinetools.
