@@ -36,3 +36,6 @@ A computer or laptop
 # Assets
 Every sprite within Evernight has been created by me through the use of Piskel, Paint 3D, and Pinetools.
 The sprites fire, fireAnimated, gate, gate2, gate3, lantern, lostL, lostR, note, sign1, sign2, tree, wanderL, wanderR, wolfL, wolfL2, wolfR, wolfR2, key, and star have been created through Piskel. The cabin sprite was created through both Piskel and Paint 3D. The rustedKey sprite was created through both Piskel and Pinetools.
+
+# GitHub
+The GitHub page for this game can be found (HERE)[https://github.com/Korra-os/Evernight]
